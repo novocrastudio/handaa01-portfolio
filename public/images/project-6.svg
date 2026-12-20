@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg6)"/>
+  <!-- Main Workspace Frame -->
+  <rect x="75" y="64" width="1050" height="622" rx="22" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+  <!-- Sidebar -->
+  <rect x="75" y="64" width="235" height="622" rx="22" fill="#111C33"/>
+  <rect x="285" y="64" width="25" height="622" fill="#111C33"/>
+  <line x1="310" y1="64" x2="310" y2="686" stroke="#1E293B" stroke-width="2"/>
+  <rect x="108" y="102" width="32" height="32" rx="8" fill="#2563EB"/>
+  <text x="152" y="124" font-family="system-ui, sans-serif" font-weight="700" font-size="19" fill="#F8FAFC">SprintDesk</text>
+  <rect x="102" y="166" width="182" height="38" rx="10" fill="#1D4ED8"/>
+  <text x="124" y="190" font-family="system-ui, sans-serif" font-weight="600" font-size="14" fill="#FFFFFF">Papan Sprint</text>
+  <text x="124" y="242" font-family="system-ui, sans-serif" font-size="14" fill="#94A3B8">Backlog Produk</text>
+  <text x="124" y="286" font-family="system-ui, sans-serif" font-size="14" fill="#94A3B8">Riwayat Rilis</text>
+  <text x="124" y="330" font-family="system-ui, sans-serif" font-size="14" fill="#94A3B8">Laporan Kecepatan</text>
+  <!-- Top bar -->
+  <text x="348" y="122" font-family="system-ui, sans-serif" font-weight="700" font-size="24" fill="#F8FAFC">Sprint 14 · Desain &amp; Pengembangan</text>
+  <rect x="935" y="96" width="150" height="38" rx="10" fill="#2563EB"/>
+  <text x="1010" y="120" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="14" fill="#FFFFFF">+ Tugas Baru</text>
+  <!-- 3 Kanban Columns -->
+  <rect x="348" y="164" width="232" height="486" rx="14" fill="#131E34" stroke="#1E293B"/>
+  <text x="370" y="198" font-family="system-ui, sans-serif" font-weight="700" font-size="14" fill="#94A3B8">RENCANA</text>
+  <rect x="366" y="218" width="196" height="114" rx="12" fill="#1E293B"/>
+  <rect x="382" y="234" width="68" height="22" rx="6" fill="#1D4ED8"/>
+  <text x="416" y="249" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">UI System</text>
+  <text x="382" y="280" font-family="system-ui, sans-serif" font-weight="600" font-size="14" fill="#F8FAFC">Audit kontras warna</text>
+  <text x="382" y="302" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">Komponen tombol &amp; form</text>
+  <rect x="366" y="348" width="196" height="106" rx="12" fill="#1E293B"/>
+  <text x="382" y="384" font-family="system-ui, sans-serif" font-weight="600" font-size="14" fill="#F8FAFC">Integrasi API Auth</text>
+  <text x="382" y="408" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">Validasi sesi &amp; token</text>
+
+  <rect x="602" y="164" width="232" height="486" rx="14" fill="#131E34" stroke="#1E293B"/>
+  <text x="624" y="198" font-family="system-ui, sans-serif" font-weight="700" font-size="14" fill="#60A5FA">SEDANG DIKERJAKAN</text>
+  <rect x="620" y="218" width="196" height="128" rx="12" fill="#1E293B" stroke="#2563EB" stroke-width="1.5"/>
+  <rect x="636" y="234" width="76" height="22" rx="6" fill="#0F766E"/>
+  <text x="674" y="249" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Frontend</text>
+  <text x="636" y="280" font-family="system-ui, sans-serif" font-weight="600" font-size="14" fill="#F8FAFC">Animasi transisi scroll</text>
+  <rect x="636" y="306" width="160" height="8" rx="4" fill="#0F172A"/>
+  <rect x="636" y="306" width="118" height="8" rx="4" fill="#3B82F6"/>
+
+  <rect x="856" y="164" width="232" height="486" rx="14" fill="#131E34" stroke="#1E293B"/>
+  <text x="878" y="198" font-family="system-ui, sans-serif" font-weight="700" font-size="14" fill="#4ADE80">SELESAI</text>
+  <rect x="874" y="218" width="196" height="108" rx="12" fill="#1E293B"/>
+  <text x="890" y="256" font-family="system-ui, sans-serif" font-weight="600" font-size="14" fill="#F8FAFC">Setup CI &amp; Preview</text>
+  <text x="890" y="280" font-family="system-ui, sans-serif" font-size="12" fill="#86EFAC">Build lolos 100%</text>
+  <rect x="874" y="342" width="196" height="108" rx="12" fill="#1E293B"/>
+  <text x="890" y="380" font-family="system-ui, sans-serif" font-weight="600" font-size="14" fill="#F8FAFC">Skema Database v2</text>
+  <text x="890" y="404" font-family="system-ui, sans-serif" font-size="12" fill="#86EFAC">Migrasi terverifikasi</text>
+</svg>

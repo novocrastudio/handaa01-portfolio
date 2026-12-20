@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700">
+  <rect width="1000" height="700" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="22" height="700" fill="#2563EB"/>
+  <rect x="22" y="0" width="8" height="700" fill="#10B981"/>
+  <rect x="48" y="34" width="914" height="632" rx="12" fill="none" stroke="#E2E8F0" stroke-width="2"/>
+  <circle cx="842" cy="146" r="56" fill="#EFF6FF" stroke="#2563EB" stroke-width="3"/>
+  <text x="842" y="142" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="16" fill="#1D4ED8">DEV</text>
+  <text x="842" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#475569">COMMUNITY</text>
+  <text x="95" y="128" font-family="system-ui, sans-serif" font-weight="800" font-size="42" fill="#0F172A">CERTIFICATE</text>
+  <text x="95" y="164" font-family="system-ui, sans-serif" font-weight="600" font-size="22" fill="#2563EB">OF APPRECIATION</text>
+  <text x="95" y="204" font-family="system-ui, sans-serif" font-size="14" fill="#64748B">ID: COMM-DEV-2026-014</text>
+  <line x1="95" y1="230" x2="620" y2="230" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="95" y="286" font-family="system-ui, sans-serif" font-size="17" fill="#475569">Proudly presented to</text>
+  <text x="95" y="352" font-family="system-ui, sans-serif" font-weight="800" font-size="46" fill="#0F172A">Handaa01</text>
+  <text x="95" y="408" font-family="system-ui, sans-serif" font-size="18" fill="#334155">For active participation as Community Member and Web Contributor</text>
+  <text x="95" y="438" font-family="system-ui, sans-serif" font-size="18" fill="#334155">during the 2025 - 2026 Developer Study Jam series.</text>
+  <rect x="95" y="510" width="230" height="44" rx="8" fill="#EFF6FF"/>
+  <text x="210" y="537" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="15" fill="#1D4ED8">Frontend &amp; UI Track</text>
+  <line x1="650" y1="576" x2="890" y2="576" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="770" y="604" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Chapter Lead · 2026</text>
+</svg>

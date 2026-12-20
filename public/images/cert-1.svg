@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700">
+  <rect width="1000" height="700" fill="#FFFDF8"/>
+  <rect x="28" y="28" width="944" height="644" fill="none" stroke="#1E3A8A" stroke-width="6"/>
+  <rect x="42" y="42" width="916" height="616" fill="none" stroke="#D97706" stroke-width="2"/>
+  <!-- Corner ornaments -->
+  <polygon points="28,28 140,28 28,140" fill="#1E3A8A"/>
+  <polygon points="972,672 860,672 972,560" fill="#1E3A8A"/>
+  <polygon points="972,28 890,28 972,110" fill="#D97706" opacity="0.85"/>
+  <polygon points="28,672 110,672 28,590" fill="#D97706" opacity="0.85"/>
+  <!-- Content -->
+  <text x="500" y="138" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="44" fill="#1E3A8A">SERTIFIKAT PENGHARGAAN</text>
+  <text x="500" y="178" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#B45309">CONTOH DOKUMEN · DAPAT DIGANTI DI PANEL ADMIN</text>
+  <line x1="320" y1="205" x2="680" y2="205" stroke="#D97706" stroke-width="2"/>
+  <text x="500" y="255" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#475569">Diberikan kepada</text>
+  <text x="500" y="322" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="46" fill="#0F172A">Handaa01</text>
+  <line x1="250" y1="342" x2="750" y2="342" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="500" y="392" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="22" fill="#1D4ED8">PEMATERI WORKSHOP PEMROGRAMAN WEB</text>
+  <text x="500" y="432" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" fill="#334155">Atas kontribusi sebagai narasumber sesi praktik pengembangan frontend modern</text>
+  <text x="500" y="458" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" fill="#334155">dan arsitektur antarmuka interaktif bagi mahasiswa informatika.</text>
+  <!-- Gold seal -->
+  <circle cx="500" cy="560" r="46" fill="#FEF3C7" stroke="#D97706" stroke-width="4"/>
+  <circle cx="500" cy="560" r="35" fill="#D97706"/>
+  <text x="500" y="566" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">VERIFIED</text>
+  <!-- Signatures -->
+  <line x1="150" y1="585" x2="350" y2="585" stroke="#64748B" stroke-width="1.5"/>
+  <text x="250" y="612" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Ketua Pelaksana</text>
+  <line x1="650" y1="585" x2="850" y2="585" stroke="#64748B" stroke-width="1.5"/>
+  <text x="750" y="612" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Koordinator Program</text>
+</svg>

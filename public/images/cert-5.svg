@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700">
+  <rect width="1000" height="700" fill="#F1F5F9"/>
+  <rect x="30" y="30" width="940" height="640" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M30 50 Q30 30 50 30 L320 30 L240 160 L30 160 Z" fill="#2563EB"/>
+  <path d="M970 650 Q970 670 950 670 L700 670 L780 540 L970 540 Z" fill="#0F172A"/>
+  <text x="72" y="102" font-family="system-ui, sans-serif" font-weight="800" font-size="22" fill="#FFFFFF">UI/UX LAB</text>
+  <text x="500" y="198" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="38" fill="#0F172A">DESIGN SYSTEMS CERTIFICATE</text>
+  <text x="500" y="254" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" fill="#475569">Awarded in recognition of completing studio track to</text>
+  <text x="500" y="324" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="46" fill="#1D4ED8">Handaa01</text>
+  <text x="500" y="388" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#334155">Component Tokens, WCAG Accessibility, Responsive Grids &amp; Interactive Prototyping</text>
+  <rect x="380" y="440" width="240" height="40" rx="20" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="500" y="465" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="14" fill="#1D4ED8">Completed · March 2026</text>
+  <line x1="150" y1="576" x2="360" y2="576" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="255" y="602" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Design Mentor</text>
+</svg>

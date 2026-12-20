@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700">
+  <rect width="1000" height="700" fill="#090D16"/>
+  <rect x="28" y="28" width="944" height="644" fill="none" stroke="#F59E0B" stroke-width="4"/>
+  <rect x="44" y="44" width="912" height="612" fill="none" stroke="#F59E0B" stroke-width="1" opacity="0.5"/>
+  <text x="500" y="138" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="44" fill="#FDE68A">CERTIFICATE</text>
+  <text x="500" y="176" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#F59E0B">OF APPRECIATION</text>
+  <text x="500" y="246" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#CBD5E1">This award is proudly presented to</text>
+  <text x="500" y="316" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="48" fill="#FFFFFF">Handaa01</text>
+  <rect x="230" y="356" width="540" height="50" rx="8" fill="#F59E0B"/>
+  <text x="500" y="388" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="20" fill="#090D16">BEST CATEGORY OF UI/UX DESIGNER</text>
+  <text x="500" y="458" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" fill="#CBD5E1">Recognized for craft, visual clarity, and interactive prototype execution</text>
+  <text x="500" y="486" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" fill="#CBD5E1">during the Annual Digital Product Showcase 2026.</text>
+  <line x1="360" y1="584" x2="640" y2="584" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="500" y="612" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FDE68A">Executive Jury Panel · 2026</text>
+</svg>

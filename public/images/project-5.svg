@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+    <linearGradient id="accent5" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg5)"/>
+  <circle cx="1060" cy="120" r="240" fill="#BFDBFE" opacity="0.45"/>
+  <circle cx="120" cy="680" r="200" fill="#93C5FD" opacity="0.3"/>
+  <!-- Browser window -->
+  <rect x="90" y="70" width="1020" height="610" rx="22" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="90" y="70" width="1020" height="52" rx="22" fill="#F8FAFC"/>
+  <rect x="90" y="100" width="1020" height="22" fill="#F8FAFC"/>
+  <line x1="90" y1="122" x2="1110" y2="122" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="128" cy="96" r="7" fill="#F87171"/>
+  <circle cx="152" cy="96" r="7" fill="#FBBF24"/>
+  <circle cx="176" cy="96" r="7" fill="#34D399"/>
+  <rect x="380" y="84" width="440" height="24" rx="12" fill="#E2E8F0"/>
+  <text x="600" y="101" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#475569">oceancart.id / marketplace</text>
+  <!-- App header -->
+  <rect x="135" y="152" width="38" height="38" rx="10" fill="url(#accent5)"/>
+  <path d="M144 174 C150 165, 158 165, 164 174 C158 180, 150 180, 144 174 Z" fill="#FFFFFF"/>
+  <text x="188" y="178" font-family="system-ui, sans-serif" font-weight="700" font-size="22" fill="#0F172A">OceanCart</text>
+  <rect x="860" y="154" width="210" height="34" rx="10" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="965" y="176" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1D4ED8">Lacak Pengiriman</text>
+  <!-- Hero banner inside app -->
+  <rect x="135" y="212" width="935" height="175" rx="18" fill="#0F172A"/>
+  <text x="175" y="266" font-family="system-ui, sans-serif" font-weight="700" font-size="30" fill="#FFFFFF">Pasar Hasil Laut Langsung dari Nelayan</text>
+  <text x="175" y="302" font-family="system-ui, sans-serif" font-size="16" fill="#CBD5E1">Distribusi rantai dingin terpantau dari pelabuhan hingga dapur restoran.</text>
+  <rect x="175" y="324" width="165" height="40" rx="10" fill="#2563EB"/>
+  <text x="257" y="349" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Lihat Katalog</text>
+  <rect x="780" y="242" width="250" height="118" rx="14" fill="#1E293B" stroke="#334155"/>
+  <text x="802" y="274" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">Suhu Rantai Dingin</text>
+  <text x="802" y="314" font-family="system-ui, sans-serif" font-weight="700" font-size="32" fill="#38BDF8">2.4 C</text>
+  <text x="802" y="342" font-family="system-ui, sans-serif" font-size="12" fill="#86EFAC">Status: Terjaga Stabil</text>
+  <!-- Product cards row -->
+  <rect x="135" y="414" width="295" height="226" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="155" y="434" width="255" height="106" rx="10" fill="#DBEAFE"/>
+  <circle cx="282" cy="487" r="34" fill="#2563EB" opacity="0.2"/>
+  <path d="M242 487 C262 465, 302 465, 322 487 C302 509, 262 509, 242 487 Z" fill="#1D4ED8"/>
+  <text x="155" y="570" font-family="system-ui, sans-serif" font-weight="700" font-size="17" fill="#0F172A">Tuna Sirip Kuning</text>
+  <text x="155" y="596" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Tangkapan Pagi · Grade A</text>
+  <text x="155" y="624" font-family="system-ui, sans-serif" font-weight="700" font-size="16" fill="#1D4ED8">Rp 85.000 / kg</text>
+
+  <rect x="455" y="414" width="295" height="226" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="475" y="434" width="255" height="106" rx="10" fill="#E0F2FE"/>
+  <circle cx="602" cy="487" r="34" fill="#0284C7" opacity="0.22"/>
+  <rect x="572" y="472" width="60" height="30" rx="15" fill="#0369A1"/>
+  <text x="475" y="570" font-family="system-ui, sans-serif" font-weight="700" font-size="17" fill="#0F172A">Udang Vaname Segar</text>
+  <text x="475" y="596" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Tambak Pesisir · 30 ekor</text>
+  <text x="475" y="624" font-family="system-ui, sans-serif" font-weight="700" font-size="16" fill="#1D4ED8">Rp 92.000 / kg</text>
+
+  <rect x="775" y="414" width="295" height="226" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="795" y="434" width="255" height="106" rx="10" fill="#EEF2FF"/>
+  <circle cx="922" cy="487" r="34" fill="#4338CA" opacity="0.2"/>
+  <polygon points="922,462 952,506 892,506" fill="#4338CA"/>
+  <text x="795" y="570" font-family="system-ui, sans-serif" font-weight="700" font-size="17" fill="#0F172A">Kakap Merah Utuh</text>
+  <text x="795" y="596" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Koperasi Nelayan · Segar</text>
+  <text x="795" y="624" font-family="system-ui, sans-serif" font-weight="700" font-size="16" fill="#1D4ED8">Rp 78.000 / kg</text>
+</svg>

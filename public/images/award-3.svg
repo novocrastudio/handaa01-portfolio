@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700">
+  <rect width="1000" height="700" fill="#FFFDF5"/>
+  <rect x="30" y="30" width="940" height="640" fill="none" stroke="#B45309" stroke-width="5"/>
+  <rect x="46" y="46" width="908" height="608" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  <polygon points="30,30 130,30 30,130" fill="#B45309"/>
+  <polygon points="970,30 870,30 970,130" fill="#B45309"/>
+  <polygon points="30,670 130,670 30,570" fill="#B45309"/>
+  <polygon points="970,670 870,670 970,570" fill="#B45309"/>
+  <text x="500" y="148" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="42" fill="#92400E">CERTIFICATE OF ACHIEVEMENT</text>
+  <text x="500" y="200" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" fill="#78350F">This certificate is proudly presented to</text>
+  <text x="500" y="280" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="48" fill="#0F172A">Handaa01</text>
+  <line x1="250" y1="304" x2="750" y2="304" stroke="#D97706" stroke-width="2"/>
+  <text x="500" y="368" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="32" fill="#B45309">BRONZE MEDAL</text>
+  <text x="500" y="422" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#334155">National Student Innovation &amp; Web Engineering Competition</text>
+  <text x="500" y="452" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#475569">Software Product &amp; Public Impact Category · 2025</text>
+  <circle cx="500" cy="558" r="44" fill="#FEF3C7" stroke="#B45309" stroke-width="4"/>
+  <text x="500" y="564" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="14" fill="#92400E">BRONZE</text>
+</svg>

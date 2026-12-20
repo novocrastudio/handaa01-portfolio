@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700">
+  <rect width="1000" height="700" fill="#0B1120"/>
+  <rect x="30" y="30" width="940" height="640" rx="18" fill="#111827" stroke="#334155" stroke-width="2"/>
+  <rect x="52" y="52" width="896" height="596" rx="12" fill="none" stroke="#1E3A8A" stroke-width="1.5"/>
+  <rect x="90" y="96" width="170" height="34" rx="8" fill="#1D4ED8"/>
+  <text x="175" y="118" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="13" fill="#FFFFFF">CLOUD &amp; BACKEND</text>
+  <text x="90" y="196" font-family="system-ui, sans-serif" font-weight="800" font-size="40" fill="#F8FAFC">CERTIFICATE OF COMPLETION</text>
+  <text x="90" y="256" font-family="system-ui, sans-serif" font-size="17" fill="#94A3B8">Presented to</text>
+  <text x="90" y="324" font-family="system-ui, sans-serif" font-weight="800" font-size="46" fill="#60A5FA">Handaa01</text>
+  <text x="90" y="384" font-family="system-ui, sans-serif" font-weight="600" font-size="22" fill="#E2E8F0">REST API Design, Database Modeling &amp; Cloud Deployment</text>
+  <text x="90" y="424" font-family="system-ui, sans-serif" font-size="16" fill="#94A3B8">Hands-on engineering labs covering container workflows, authentication,</text>
+  <text x="90" y="450" font-family="system-ui, sans-serif" font-size="16" fill="#94A3B8">and automated monitoring pipelines.</text>
+  <line x1="90" y1="564" x2="340" y2="564" stroke="#475569" stroke-width="1.5"/>
+  <text x="90" y="592" font-family="system-ui, sans-serif" font-size="14" fill="#CBD5E1">Program Instructor · 2025</text>
+  <circle cx="835" cy="540" r="54" fill="#1E293B" stroke="#3B82F6" stroke-width="3"/>
+  <text x="835" y="546" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="15" fill="#93C5FD">2025</text>
+</svg>

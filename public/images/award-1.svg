@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700">
+  <defs>
+    <linearGradient id="aw1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="700" fill="url(#aw1)"/>
+  <rect x="34" y="34" width="932" height="632" rx="18" fill="none" stroke="#60A5FA" stroke-width="2" opacity="0.5"/>
+  <rect x="48" y="48" width="904" height="604" rx="12" fill="none" stroke="#FBBF24" stroke-width="1.5" opacity="0.65"/>
+  <circle cx="500" cy="145" r="48" fill="#FEF3C7" stroke="#F59E0B" stroke-width="4"/>
+  <polygon points="500,112 512,138 540,141 519,160 525,188 500,174 475,188 481,160 460,141 488,138" fill="#D97706"/>
+  <text x="500" y="246" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="40" fill="#FFFFFF">SERTIFIKAT PENGHARGAAN</text>
+  <text x="500" y="286" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="19" fill="#FCD34D">FINALIS LOMBA UI/UX NASIONAL</text>
+  <text x="500" y="362" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="48" fill="#FFFFFF">Handaa01</text>
+  <line x1="260" y1="384" x2="740" y2="384" stroke="#60A5FA" stroke-width="1.5" opacity="0.6"/>
+  <text x="500" y="438" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#E2E8F0">Atas pencapaian desain produk digital dan pengujian kegunaan terbaik</text>
+  <text x="500" y="468" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#E2E8F0">pada Kompetisi Teknologi Mahasiswa Tingkat Nasional 2026.</text>
+  <line x1="170" y1="578" x2="380" y2="578" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="275" y="606" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#CBD5E1">Ketua Dewan Juri</text>
+  <line x1="620" y1="578" x2="830" y2="578" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="725" y="606" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#CBD5E1">Ketua Panitia</text>
+</svg>

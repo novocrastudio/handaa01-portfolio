@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700">
+  <rect width="1000" height="700" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1000" height="16" fill="#0F172A"/>
+  <rect x="780" y="16" width="220" height="684" fill="#0F172A"/>
+  <circle cx="890" cy="180" r="64" fill="#1E293B" stroke="#38BDF8" stroke-width="3"/>
+  <text x="890" y="176" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="18" fill="#38BDF8">LULUS</text>
+  <text x="890" y="198" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#CBD5E1">PREDIKAT BAIK</text>
+  <text x="890" y="610" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#94A3B8">CODE ACADEMY</text>
+  <text x="80" y="128" font-family="system-ui, sans-serif" font-weight="800" font-size="34" fill="#0F172A">SERTIFIKAT KELULUSAN</text>
+  <text x="80" y="162" font-family="system-ui, sans-serif" font-size="15" fill="#475569">No. REG-FE-2026-8841</text>
+  <line x1="80" y1="190" x2="680" y2="190" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="80" y="246" font-family="system-ui, sans-serif" font-size="17" fill="#475569">Diberikan kepada</text>
+  <text x="80" y="308" font-family="system-ui, sans-serif" font-weight="800" font-size="44" fill="#1D4ED8">Handaa01</text>
+  <text x="80" y="368" font-family="system-ui, sans-serif" font-weight="700" font-size="24" fill="#0F172A">Belajar Membuat Aplikasi Web dengan React &amp; Next.js</text>
+  <text x="80" y="410" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Menyelesaikan kurikulum komponen terstruktur, state management,</text>
+  <text x="80" y="436" font-family="system-ui, sans-serif" font-size="16" fill="#334155">routing modern, dan evaluasi proyek aplikasi web responsif.</text>
+  <text x="80" y="592" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Terbit: Januari 2026 · Berlaku hingga 2029</text>
+</svg>

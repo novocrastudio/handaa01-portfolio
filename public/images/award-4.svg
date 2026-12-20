@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700">
+  <rect width="1000" height="700" fill="#F8FAFC"/>
+  <rect x="30" y="30" width="940" height="640" rx="14" fill="#FFFFFF" stroke="#1E40AF" stroke-width="4"/>
+  <rect x="46" y="46" width="908" height="608" rx="8" fill="none" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="500" y="132" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="16" fill="#1D4ED8">KOMPETISI INOVASI DIGITAL MAHASISWA</text>
+  <text x="500" y="186" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="42" fill="#0F172A">SERTIFIKAT FINALIS</text>
+  <text x="500" y="246" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" fill="#475569">Diberikan kepada</text>
+  <text x="500" y="316" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="46" fill="#1E3A8A">Handaa01</text>
+  <rect x="310" y="346" width="380" height="44" rx="22" fill="#EFF6FF" stroke="#2563EB"/>
+  <text x="500" y="374" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="18" fill="#1D4ED8">TOP 10 FINALIS · WEB DEVELOPMENT</text>
+  <text x="500" y="440" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" fill="#334155">Atas kontribusi pengembangan aplikasi layanan digital masyarakat</text>
+  <text x="500" y="468" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" fill="#334155">dengan pendekatan aksesibilitas dan performa tinggi.</text>
+  <line x1="160" y1="576" x2="390" y2="576" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="275" y="604" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Ketua Penyelenggara</text>
+  <line x1="610" y1="576" x2="840" y2="576" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="725" y="604" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Koordinator Juri</text>
+</svg>

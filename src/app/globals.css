@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+:root {
+  --accent-primary: #2563EB;
+  --accent-hover: #1D4ED8;
+  --surface-dark: #060A14;
+  --surface-dark-card: #0E1525;
+  --surface-light: #F8FAFC;
+  --surface-light-card: #FFFFFF;
+}
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+    font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+    background-color: var(--surface-dark);
+    color: #F8FAFC;
+  }
+
+  body {
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Accessible interaction affordances (R-39) */
+  a[href],
+  button:not(:disabled),
+  summary,
+  select:not(:disabled),
+  label[for],
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [role="tab"]:not([aria-disabled="true"]),
+  [role="switch"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  select:disabled,
+  input:disabled,
+  textarea:disabled,
+  [aria-disabled="true"] {
+    cursor: not-allowed;
+  }
+
+  /* High-contrast visible focus ring across dark & light sections (R-32) */
+  :focus-visible {
+    outline: 2.5px solid #3B82F6;
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-outfit), var(--font-jakarta), system-ui, sans-serif;
+}
+
+/* Masked vertical scroll container for Experience list */
+.experience-scroll-mask {
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    black 14%,
+    black 86%,
+    transparent 100%
+  );
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    black 14%,
+    black 86%,
+    transparent 100%
+  );
+}
+
+/* Thin subtle scrollbar inside Experience & Guestbook containers */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.35) transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+
+/* Hide scrollbar for horizontal portfolio carousel */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
